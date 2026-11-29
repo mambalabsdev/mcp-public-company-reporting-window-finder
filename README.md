@@ -1,5 +1,7 @@
 # Reporting Window Finder MCP Server
 
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-public-company-reporting-window-finder/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-public-company-reporting-window-finder)
+
 <a href="https://mcprush.com/to/public-company-reporting-window-finder-mcp?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/public-company-reporting-window-finder-mcp/card.svg" alt="Public Company Reporting Window Finder MCP server" /></a>
 
 MCP server for the Mamba Labs [Reporting Window Finder](https://apify.com/mambalabs/public-company-reporting-window-finder) actor on Apify.
