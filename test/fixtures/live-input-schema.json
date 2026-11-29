@@ -1,10 +1,10 @@
 {
   "_provenance": {
-    "source": "GET https://api.apify.com/v2/actor-builds/1tl6SXZbjiLCBVnAx",
+    "source": "GET https://api.apify.com/v2/actor-builds/9Ana6mQd6LAQtg4OT",
     "actorId": "uINxR7a1IW8qUTRUX",
-    "buildNumber": "0.0.15",
-    "buildId": "1tl6SXZbjiLCBVnAx",
-    "copiedAt": "2026-10-16",
+    "buildNumber": "0.0.33",
+    "buildId": "9Ana6mQd6LAQtg4OT",
+    "copiedAt": "2026-11-29",
     "note": "Copied verbatim from the live build record. Regenerate with scripts/sync-input-schema-fixture.mjs. Never hand edit, and never derive it from src/index.ts, which is the thing it exists to check."
   },
   "schema": {
@@ -387,6 +387,13 @@
         "description": "Maximum rows for universe and season. Truncation is always reported, never silent.",
         "editor": "textfield",
         "default": "1000"
+      },
+      "max_charge_usd": {
+        "title": "Maximum charge for this run (USD)",
+        "type": "number",
+        "description": "Optional. The run returns no row that would take this run's total past this amount in USD, writes one notice row saying it stopped, and keeps every row already charged. Leave it empty for no cap of your own; the maximum cost per run set in Apify is honored either way.",
+        "editor": "number",
+        "minimum": 0
       },
       "source_tag": {
         "title": "Source Tag",

@@ -68,6 +68,7 @@ Every parameter is optional unless a tool says otherwise. The Tools column names
 | `season_split_by` | string (`none`, `sector`, `country`, `exchange_code`) | `get_reporting_season` | season mode. Optional second dimension. |
 | `season_from` | string | `get_reporting_season` | season mode. ISO date. Defaults to today. |
 | `season_to` | string | `get_reporting_season` | season mode. ISO date. Defaults to 180 days from today. |
+| `max_charge_usd` | number | all five | Optional spending cap for this call, in USD. The run returns no row that would take its total past this amount, writes one notice row saying it stopped, and keeps every row already charged. Empty relies only on the maximum cost per run set in Apify. |
 
 ## Install
 
