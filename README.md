@@ -1,6 +1,6 @@
 # Reporting Window Finder MCP Server
 
-[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-public-company-reporting-window-finder/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-public-company-reporting-window-finder)
+[![Glama score](https://glama.ai/mcp/servers/mambalabsdev/mcp-public-company-reporting-window-finder/badges/score.svg)](https://glama.ai/mcp/servers/mambalabsdev/mcp-public-company-reporting-window-finder) <a href="https://serverdex.io/server/com-mambabuilt-mcp-public-company-reporting-window-finder?utm_source=badge"><img src="https://serverdex.io/brand/badge.svg" alt="Reporting Window Finder: listed on Serverdex" width="123" height="40" loading="lazy"></a>
 
 <a href="https://mcprush.com/to/public-company-reporting-window-finder-mcp?ref=badge"><img width="380" height="200" src="https://mcprush.com/badge/public-company-reporting-window-finder-mcp/card.svg" alt="Public Company Reporting Window Finder MCP server" /></a>
 
