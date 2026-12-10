@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-public-company-reporting-window-finder"
+        "@mambalabsdev/mcp-public-company-reporting-window-finder@1.1.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
