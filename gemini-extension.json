@@ -1,6 +1,6 @@
 {
   "name": "mcp-public-company-reporting-window-finder",
-  "version": "1.1.4",
+  "version": "1.1.6",
   "description": "MCP server for the Mamba Labs Reporting Window Finder actor on Apify. A domain, ticker, ISIN, LEI or CIK in, and out comes fiscal year end, reporting cadence, the next reporting date, days to event and the open and close of an outreach window. Five tools,",
   "mcpServers": {
     "mcp-public-company-reporting-window-finder": {
